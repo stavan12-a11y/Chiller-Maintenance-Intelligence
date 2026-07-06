@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd chiller-demo && npm install",
+  "buildCommand": "cd chiller-demo && npm run build",
+  "outputDirectory": "chiller-demo/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

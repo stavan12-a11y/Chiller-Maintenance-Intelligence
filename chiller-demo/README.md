@@ -30,6 +30,14 @@ npm run build
 npm run preview
 ```
 
+## Deploy on Vercel
+
+**Option A (recommended):** Import the repo and set **Root Directory** to `chiller-demo`. Vercel will auto-detect Vite.
+
+**Option B:** Deploy from repo root — a root `vercel.json` is included that builds `chiller-demo` automatically.
+
+After deploy, open your `*.vercel.app` URL. If you still see 404, go to Project Settings → General → Root Directory and set it to `chiller-demo`, then redeploy.
+
 ## Columns
 
 | Column | Description |
