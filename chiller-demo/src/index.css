@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tamu-maroon: #500000;
+  --color-tamu-maroon-dark: #3d0000;
+  --color-tamu-maroon-light: #732f2f;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
