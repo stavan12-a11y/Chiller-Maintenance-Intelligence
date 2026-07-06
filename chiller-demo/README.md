@@ -11,7 +11,7 @@ A pilot demo tool for **Chiller CH-401** at Texas A&M UES. Surfaces 5 years of C
 
 ## Demo Data
 
-55 synthetic work orders (2020–2025) for Trane CVHE Series R Chiller CH-401. Replace `src/data/workOrders.ts` with your cleaned CMMS export to use real data.
+**120 work orders** spanning **2015–2025** (10 years) for Trane CVHE Series R Chiller CH-401. Replace `src/data/workOrders.ts` with your cleaned CMMS export to use real data. Regenerate demo data with `node scripts/generate-work-orders.mjs`.
 
 ## Run locally
 
